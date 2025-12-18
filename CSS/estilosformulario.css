@@ -1,0 +1,110 @@
+body 
+{
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    background-image: url(../restaurante.jpeg);
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+
+form 
+{
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+h1
+{
+    text-align: center;
+    font-size: 50px;
+    color: #648558; 
+    text-shadow: 
+        0 0 5px #fcfffb,
+        0 0 10px #648558,
+        0 0 20px #648558,
+        0 0 40px #ffffff;
+    margin-bottom: 30px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+
+fieldset 
+{
+    border: 2px solid #648558;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend 
+{
+    font-weight: bold;
+    color: #648558;
+    padding: 0 10px;
+}
+
+
+label 
+{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea,
+select 
+{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+textarea 
+{
+    resize: vertical;
+}
+
+button 
+{
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"] 
+{
+    background-color: #648558;
+    color: white;
+}
+
+button[type="submit"]:hover 
+{
+    background-color: #648558;
+}
+
+button[type="button"] 
+{
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+button[type="button"]:hover 
+{
+    background-color: #e0e0e0;
+}
