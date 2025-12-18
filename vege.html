@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Recetas de cocina casolanes</title>
+  <link rel="stylesheet" href="CSS/estilospostre.css">
+</head>
+<body>
+    <header>
+            <h1><b>Verduras mas usadas en la cocina.</b></h1>
+    </header>
+
+    <button type="button" onclick="goBack()">← Volver</button>
+    
+    <main>
+        <article>
+            <h1>🧅 1. Cebolla</h1>
+            <img src="cebolla.jpeg">
+        </article>
+
+        <article>
+            <h1>🧄 2. Ajo</h1>
+            <img src="ajo.jpeg">
+        </article>
+
+        <article>
+            <h1>🥕 3. Zanahoria</h1>
+            <img src="zanahoria.jpeg">
+        </article>
+    </main>
+
+    <footer>
+        <p>Alicia©2025</p>
+    </footer>
+
+    <script>
+        function goBack() 
+        {
+        if (window.history.length > 1) {
+            window.history.back();
+        } else {
+            window.location.href = "index.html"; // Pon aquí tu página inicial
+        }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Recetas de cocina casolanes</title>
+  <link rel="stylesheet" href="../PAELLA/CSS/estilos_postre.css">
+</head>
+<body>
+    <header>
+            <h1><b>Postres más recomendados</b></h1>
+    </header>
+
+    <button type="button" onclick="goBack()">← Volver</button>
+    
+    <main>
+        <article>
+            <h1>🥧 1. Tiramisú (Italia)</h1>
+            <img src="Tiramisu.jpeg">
+        </article>
+
+        <article>
+            <h1>🍫 2. Brownie con helado (EE. UU.)</h1>
+            <img src="brownie.jpeg">
+        </article>
+
+        <article>
+            <h1>🍮 3. Flan / Crème caramel (internacional)</h1>
+            <img src="Flan.jpeg">
+        </article>
+    </main>
+
+    <footer>
+        <p>Alicia©2025</p>
+    </footer>
+    <script>
+        function goBack() 
+        {
+        if (window.history.length > 1) {
+            window.history.back();
+        } else {
+            window.location.href = "index.html"; // Pon aquí tu página inicial
+        }
+        }
+    </script>
+</body>
+</html>

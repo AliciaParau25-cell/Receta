@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Recetas de cocina casolanes</title>
+  <link rel="stylesheet" href="CSS/estilospostre.css">
+</head>
+<body>
+    <header>
+            <h1><b>Título artículo 3</b></h1>
+    </header>
+
+    <button type="button" onclick="goBack()">← Volver</button>
+    
+    <main>
+        <article>
+            <h1>Energía solar</h1>
+            <img src="energia.jpeg">
+        </article>
+
+        <article>
+            <h1>Europa</h1>
+            <img src="europa.jpeg">
+        </article>
+
+    </main>
+
+    <footer>
+        <p>Alicia©2025</p>
+    </footer>
+
+    <script>
+        function goBack() 
+        {
+        if (window.history.length > 1) {
+            window.history.back();
+        } else {
+            window.location.href = "index.html"; // Pon aquí tu página inicial
+        }
+        }
+    </script>
+
+</body>
+</html>
